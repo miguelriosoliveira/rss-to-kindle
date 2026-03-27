@@ -1,0 +1,36 @@
+{
+  "name": "rss-to-kindle",
+  "version": "1.0.0",
+  "description": "Transform an RSS feed into mini ebooks",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "check": "npm run build && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miguelriosoliveira/rss-to-kindle.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/miguelriosoliveira/rss-to-kindle/issues"
+  },
+  "homepage": "https://github.com/miguelriosoliveira/rss-to-kindle#readme",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/nodemailer": "^7.0.11",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "epub-gen-memory": "^1.1.2",
+    "nodemailer": "^8.0.4",
+    "rss-parser": "^3.13.0"
+  }
+}
